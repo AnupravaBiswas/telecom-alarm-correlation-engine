@@ -250,16 +250,29 @@ Dashboard pages:
 
 ## Screenshots
 
-Screenshots can be added after the Power BI report is built.
+### Overview
 
-```text
-dashboard/screenshots/overview.png
-dashboard/screenshots/root-cause-analysis.png
-dashboard/screenshots/alarm-trend.png
-dashboard/screenshots/site-health.png
-dashboard/screenshots/vendor-analysis.png
-dashboard/screenshots/technology-analysis.png
-```
+![Overview](dashboard/screenshots/overview.png)
+
+### Root Cause Analysis
+
+![Root Cause Analysis](dashboard/screenshots/root-cause-analysis.png)
+
+### Alarm Trend
+
+![Alarm Trend](dashboard/screenshots/alarm-trend.png)
+
+### Site Health
+
+![Site Health](dashboard/screenshots/site-health.png)
+
+### Vendor Analysis
+
+![Vendor Analysis](dashboard/screenshots/vendor-analysis.png)
+
+### Technology Analysis
+
+![Technology Analysis](dashboard/screenshots/technology-analysis.png)
 
 ## Future Enhancements
 
