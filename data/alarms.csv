@@ -1,0 +1,501 @@
+Timestamp,Site_ID,Technology,Alarm_Name,Severity,Vendor,Region
+2026-06-01 03:05:11,SITE-0077,4G,Cell Down,Major,Nokia,South
+2026-06-01 03:07:00,SITE-0077,4G,Cell Down,Major,Nokia,South
+2026-06-01 03:07:07,SITE-0077,4G,RRU Failure,Critical,Nokia,South
+2026-06-01 03:08:37,SITE-0077,4G,Cell Down,Major,Nokia,South
+2026-06-01 05:39:35,SITE-0013,2G,TRX Blocked,Major,Ericsson,East
+2026-06-01 06:58:26,SITE-0010,5G,Transmission Link Down,Critical,Ericsson,East
+2026-06-01 07:13:34,SITE-0063,2G,Transmission Link Down,Major,Nokia,South
+2026-06-01 10:39:08,SITE-0072,5G,O&M Link Failure,Major,Nokia,North
+2026-06-01 10:41:02,SITE-0072,5G,Power Failure,Major,Nokia,North
+2026-06-01 10:42:35,SITE-0072,5G,O&M Link Failure,Major,Nokia,North
+2026-06-01 11:06:18,SITE-0072,5G,TRX Blocked,Major,Nokia,North
+2026-06-01 11:09:42,SITE-0072,5G,TRX Blocked,Minor,Nokia,North
+2026-06-01 11:11:44,SITE-0072,5G,VSWR High,Major,Nokia,North
+2026-06-01 11:12:41,SITE-0072,5G,RRU Failure,Major,Nokia,North
+2026-06-01 11:12:50,SITE-0072,5G,Cell Down,Critical,Nokia,North
+2026-06-01 15:23:47,SITE-0033,3G,TRX Blocked,Minor,Ericsson,South
+2026-06-01 17:05:15,SITE-0005,2G,GPS Sync Lost,Major,Nokia,North
+2026-06-01 18:43:32,SITE-0069,3G,Battery Low,Minor,Ericsson,West
+2026-06-01 23:22:21,SITE-0077,4G,Cell Down,Critical,Nokia,South
+2026-06-01 23:27:13,SITE-0077,4G,Cell Down,Critical,Nokia,South
+2026-06-01 23:28:13,SITE-0077,4G,BBU Failure,Critical,Nokia,South
+2026-06-02 03:20:02,SITE-0061,5G,TRX Blocked,Minor,Huawei,East
+2026-06-02 03:23:56,SITE-0061,5G,Cell Down,Critical,Huawei,East
+2026-06-02 03:26:07,SITE-0061,5G,VSWR High,Major,Huawei,East
+2026-06-02 03:27:07,SITE-0061,5G,Cell Down,Critical,Huawei,East
+2026-06-02 03:27:58,SITE-0061,5G,RRU Failure,Major,Huawei,East
+2026-06-02 09:55:30,SITE-0006,3G,Power Failure,Critical,Nokia,Central
+2026-06-02 09:57:49,SITE-0006,3G,Battery Low,Minor,Nokia,Central
+2026-06-02 10:02:13,SITE-0006,3G,Battery Low,Minor,Nokia,Central
+2026-06-02 10:29:36,SITE-0019,4G,Power Failure,Critical,Nokia,South
+2026-06-02 10:36:05,SITE-0039,2G,Cell Down,Major,Nokia,South
+2026-06-02 12:40:28,SITE-0009,4G,Cell Down,Critical,Nokia,South
+2026-06-02 16:00:51,SITE-0033,3G,Power Failure,Major,Ericsson,South
+2026-06-02 16:04:11,SITE-0033,3G,O&M Link Failure,Minor,Ericsson,South
+2026-06-02 16:05:56,SITE-0033,3G,Cell Down,Major,Ericsson,South
+2026-06-02 16:06:23,SITE-0033,3G,Battery Low,Minor,Ericsson,South
+2026-06-02 16:06:57,SITE-0033,3G,O&M Link Failure,Minor,Ericsson,South
+2026-06-02 17:51:01,SITE-0018,2G,VSWR High,Minor,Nokia,South
+2026-06-02 17:53:53,SITE-0018,2G,TRX Blocked,Major,Nokia,South
+2026-06-02 17:57:28,SITE-0018,2G,RRU Failure,Critical,Nokia,South
+2026-06-02 17:58:46,SITE-0018,2G,TRX Blocked,Minor,Nokia,South
+2026-06-03 00:29:42,SITE-0033,3G,O&M Link Failure,Minor,Ericsson,South
+2026-06-03 00:31:23,SITE-0033,3G,Transmission Link Down,Major,Ericsson,South
+2026-06-03 00:32:32,SITE-0033,3G,GPS Sync Lost,Minor,Ericsson,South
+2026-06-03 00:34:20,SITE-0033,3G,GPS Sync Lost,Minor,Ericsson,South
+2026-06-03 00:37:20,SITE-0033,3G,GPS Sync Lost,Major,Ericsson,South
+2026-06-03 02:16:11,SITE-0004,2G,Cell Down,Critical,Huawei,West
+2026-06-03 02:22:26,SITE-0004,2G,BBU Failure,Critical,Huawei,West
+2026-06-03 02:23:43,SITE-0004,2G,Cell Down,Critical,Huawei,West
+2026-06-03 02:23:55,SITE-0004,2G,GPS Sync Lost,Minor,Huawei,West
+2026-06-03 06:21:14,SITE-0080,3G,Cell Down,Major,Ericsson,West
+2026-06-03 06:24:48,SITE-0080,3G,Power Failure,Critical,Ericsson,West
+2026-06-03 06:25:43,SITE-0080,3G,Cell Down,Major,Ericsson,West
+2026-06-03 06:26:27,SITE-0080,3G,Cell Down,Critical,Ericsson,West
+2026-06-03 06:29:42,SITE-0080,3G,Cell Down,Major,Ericsson,West
+2026-06-03 06:59:53,SITE-0024,2G,Cell Down,Critical,Huawei,South
+2026-06-03 07:00:14,SITE-0024,2G,GPS Sync Lost,Major,Huawei,South
+2026-06-03 07:01:17,SITE-0024,2G,Transmission Link Down,Major,Huawei,South
+2026-06-03 07:02:01,SITE-0024,2G,Cell Down,Critical,Huawei,South
+2026-06-03 08:12:48,SITE-0055,2G,O&M Link Failure,Minor,Nokia,West
+2026-06-03 08:16:54,SITE-0055,2G,O&M Link Failure,Minor,Nokia,West
+2026-06-03 08:18:14,SITE-0055,2G,Transmission Link Down,Critical,Nokia,West
+2026-06-03 08:20:14,SITE-0055,2G,Cell Down,Major,Nokia,West
+2026-06-03 09:13:38,SITE-0077,4G,GPS Sync Lost,Major,Nokia,South
+2026-06-03 09:15:35,SITE-0077,4G,Cell Down,Major,Nokia,South
+2026-06-03 09:16:05,SITE-0077,4G,Cell Down,Critical,Nokia,South
+2026-06-03 09:16:19,SITE-0077,4G,Cell Down,Major,Nokia,South
+2026-06-03 09:20:55,SITE-0077,4G,Transmission Link Down,Critical,Nokia,South
+2026-06-03 11:51:00,SITE-0077,4G,O&M Link Failure,Minor,Nokia,South
+2026-06-03 11:54:18,SITE-0077,4G,Power Failure,Major,Nokia,South
+2026-06-03 11:56:11,SITE-0077,4G,O&M Link Failure,Major,Nokia,South
+2026-06-03 13:25:04,SITE-0076,2G,Transmission Link Down,Critical,Nokia,West
+2026-06-03 13:28:37,SITE-0076,2G,O&M Link Failure,Major,Nokia,West
+2026-06-03 13:28:58,SITE-0076,2G,Cell Down,Critical,Nokia,West
+2026-06-03 13:30:38,SITE-0076,2G,Cell Down,Major,Nokia,West
+2026-06-03 13:39:08,SITE-0070,3G,Power Failure,Major,Huawei,South
+2026-06-03 15:03:35,SITE-0059,5G,O&M Link Failure,Minor,Nokia,Central
+2026-06-03 16:09:33,SITE-0024,2G,RRU Failure,Critical,Huawei,South
+2026-06-03 17:31:46,SITE-0010,5G,O&M Link Failure,Minor,Ericsson,East
+2026-06-03 17:32:08,SITE-0010,5G,Cell Down,Major,Ericsson,East
+2026-06-03 17:35:09,SITE-0010,5G,Transmission Link Down,Major,Ericsson,East
+2026-06-04 07:46:02,SITE-0028,2G,O&M Link Failure,Minor,Nokia,North
+2026-06-04 08:54:35,SITE-0018,2G,O&M Link Failure,Minor,Nokia,South
+2026-06-04 08:55:50,SITE-0018,2G,O&M Link Failure,Minor,Nokia,South
+2026-06-04 08:57:54,SITE-0018,2G,O&M Link Failure,Major,Nokia,South
+2026-06-04 08:58:42,SITE-0018,2G,Power Failure,Major,Nokia,South
+2026-06-04 10:21:59,SITE-0032,5G,O&M Link Failure,Major,Huawei,West
+2026-06-04 10:22:26,SITE-0032,5G,Cell Down,Major,Huawei,West
+2026-06-04 10:27:13,SITE-0032,5G,GPS Sync Lost,Minor,Huawei,West
+2026-06-04 10:28:53,SITE-0032,5G,BBU Failure,Critical,Huawei,West
+2026-06-04 14:18:23,SITE-0035,4G,GPS Sync Lost,Minor,Huawei,Central
+2026-06-04 18:18:31,SITE-0002,3G,TRX Blocked,Minor,Nokia,South
+2026-06-04 22:15:41,SITE-0079,5G,O&M Link Failure,Major,Nokia,West
+2026-06-04 22:18:26,SITE-0079,5G,Power Failure,Major,Nokia,West
+2026-06-04 22:19:04,SITE-0079,5G,O&M Link Failure,Major,Nokia,West
+2026-06-05 02:27:29,SITE-0017,4G,O&M Link Failure,Major,Huawei,South
+2026-06-05 02:28:16,SITE-0017,4G,Cell Down,Major,Huawei,South
+2026-06-05 02:30:47,SITE-0017,4G,Battery Low,Minor,Huawei,South
+2026-06-05 02:31:33,SITE-0017,4G,Power Failure,Major,Huawei,South
+2026-06-05 03:19:57,SITE-0075,5G,BBU Failure,Major,Huawei,North
+2026-06-05 03:39:26,SITE-0009,4G,O&M Link Failure,Minor,Nokia,South
+2026-06-05 03:40:35,SITE-0009,4G,Power Failure,Critical,Nokia,South
+2026-06-05 03:47:35,SITE-0009,4G,Battery Low,Minor,Nokia,South
+2026-06-05 08:09:57,SITE-0043,2G,O&M Link Failure,Major,Huawei,North
+2026-06-05 09:12:33,SITE-0023,3G,Cell Down,Critical,Huawei,East
+2026-06-05 14:30:10,SITE-0038,5G,O&M Link Failure,Major,Nokia,North
+2026-06-05 14:33:43,SITE-0038,5G,GPS Sync Lost,Major,Nokia,North
+2026-06-05 14:35:02,SITE-0038,5G,Cell Down,Major,Nokia,North
+2026-06-05 14:37:08,SITE-0038,5G,BBU Failure,Major,Nokia,North
+2026-06-05 14:37:51,SITE-0038,5G,O&M Link Failure,Major,Nokia,North
+2026-06-05 18:19:20,SITE-0042,5G,Battery Low,Major,Huawei,East
+2026-06-05 18:21:52,SITE-0042,5G,Power Failure,Critical,Huawei,East
+2026-06-05 18:22:05,SITE-0042,5G,O&M Link Failure,Minor,Huawei,East
+2026-06-05 23:43:26,SITE-0048,2G,VSWR High,Minor,Huawei,East
+2026-06-06 02:33:03,SITE-0010,5G,O&M Link Failure,Major,Ericsson,East
+2026-06-06 04:59:20,SITE-0013,2G,O&M Link Failure,Minor,Ericsson,East
+2026-06-06 05:01:26,SITE-0013,2G,BBU Failure,Major,Ericsson,East
+2026-06-06 05:03:09,SITE-0013,2G,GPS Sync Lost,Minor,Ericsson,East
+2026-06-06 05:03:42,SITE-0013,2G,Cell Down,Major,Ericsson,East
+2026-06-06 05:05:25,SITE-0013,2G,O&M Link Failure,Minor,Ericsson,East
+2026-06-06 05:07:37,SITE-0022,3G,Cell Down,Critical,Ericsson,East
+2026-06-06 05:10:36,SITE-0022,3G,RRU Failure,Major,Ericsson,East
+2026-06-06 05:12:45,SITE-0022,3G,Cell Down,Critical,Ericsson,East
+2026-06-06 06:57:43,SITE-0067,3G,BBU Failure,Critical,Nokia,North
+2026-06-06 08:08:47,SITE-0028,2G,Power Failure,Major,Nokia,North
+2026-06-06 17:59:23,SITE-0005,2G,Cell Down,Major,Nokia,North
+2026-06-06 17:59:48,SITE-0005,2G,Cell Down,Critical,Nokia,North
+2026-06-06 18:01:02,SITE-0005,2G,Power Failure,Critical,Nokia,North
+2026-06-06 18:27:03,SITE-0007,2G,O&M Link Failure,Minor,Huawei,South
+2026-06-06 18:33:27,SITE-0007,2G,O&M Link Failure,Major,Huawei,South
+2026-06-06 18:35:14,SITE-0007,2G,Cell Down,Critical,Huawei,South
+2026-06-06 18:35:19,SITE-0007,2G,Cell Down,Major,Huawei,South
+2026-06-06 18:36:06,SITE-0007,2G,Transmission Link Down,Major,Huawei,South
+2026-06-06 19:35:23,SITE-0043,2G,O&M Link Failure,Minor,Huawei,North
+2026-06-06 19:37:09,SITE-0043,2G,Cell Down,Critical,Huawei,North
+2026-06-06 19:37:13,SITE-0043,2G,O&M Link Failure,Minor,Huawei,North
+2026-06-06 19:41:32,SITE-0043,2G,BBU Failure,Major,Huawei,North
+2026-06-06 19:42:12,SITE-0043,2G,O&M Link Failure,Major,Huawei,North
+2026-06-07 00:07:32,SITE-0008,5G,BBU Failure,Major,Nokia,West
+2026-06-07 05:40:45,SITE-0006,3G,Transmission Link Down,Major,Nokia,Central
+2026-06-07 05:56:06,SITE-0072,5G,Battery Low,Major,Nokia,North
+2026-06-07 06:25:31,SITE-0074,4G,Transmission Link Down,Major,Ericsson,West
+2026-06-07 06:26:39,SITE-0074,4G,GPS Sync Lost,Minor,Ericsson,West
+2026-06-07 06:27:45,SITE-0074,4G,Cell Down,Major,Ericsson,West
+2026-06-07 06:30:12,SITE-0074,4G,Cell Down,Critical,Ericsson,West
+2026-06-07 06:31:07,SITE-0074,4G,Cell Down,Major,Ericsson,West
+2026-06-07 08:52:46,SITE-0046,3G,TRX Blocked,Minor,Ericsson,North
+2026-06-07 09:35:30,SITE-0013,2G,TRX Blocked,Minor,Ericsson,East
+2026-06-07 12:28:42,SITE-0031,4G,Battery Low,Major,Nokia,West
+2026-06-07 19:40:10,SITE-0074,4G,RRU Failure,Major,Ericsson,West
+2026-06-07 20:44:13,SITE-0018,2G,Cell Down,Major,Nokia,South
+2026-06-07 20:50:26,SITE-0018,2G,Transmission Link Down,Major,Nokia,South
+2026-06-07 20:52:29,SITE-0018,2G,Cell Down,Major,Nokia,South
+2026-06-07 20:57:00,SITE-0030,2G,Cell Down,Critical,Nokia,Central
+2026-06-08 06:27:25,SITE-0060,3G,Battery Low,Minor,Huawei,East
+2026-06-08 09:29:46,SITE-0015,2G,VSWR High,Minor,Ericsson,North
+2026-06-08 11:51:12,SITE-0008,5G,Cell Down,Major,Nokia,West
+2026-06-08 11:52:03,SITE-0008,5G,O&M Link Failure,Major,Nokia,West
+2026-06-08 11:53:27,SITE-0008,5G,Power Failure,Major,Nokia,West
+2026-06-08 11:54:03,SITE-0008,5G,O&M Link Failure,Major,Nokia,West
+2026-06-09 00:00:59,SITE-0023,3G,GPS Sync Lost,Major,Huawei,East
+2026-06-09 02:56:34,SITE-0045,2G,Cell Down,Major,Ericsson,West
+2026-06-09 11:30:59,SITE-0051,2G,BBU Failure,Major,Huawei,East
+2026-06-09 18:59:11,SITE-0038,5G,O&M Link Failure,Minor,Nokia,North
+2026-06-09 20:05:02,SITE-0013,2G,Power Failure,Critical,Ericsson,East
+2026-06-09 20:08:06,SITE-0013,2G,Battery Low,Major,Ericsson,East
+2026-06-09 20:09:18,SITE-0013,2G,Battery Low,Major,Ericsson,East
+2026-06-09 20:10:18,SITE-0013,2G,Cell Down,Major,Ericsson,East
+2026-06-09 22:17:21,SITE-0038,5G,TRX Blocked,Major,Nokia,North
+2026-06-10 04:42:52,SITE-0062,5G,Power Failure,Major,Huawei,West
+2026-06-10 06:42:26,SITE-0020,2G,GPS Sync Lost,Minor,Ericsson,East
+2026-06-10 07:06:29,SITE-0034,3G,Cell Down,Critical,Huawei,Central
+2026-06-10 07:07:34,SITE-0034,3G,GPS Sync Lost,Major,Huawei,Central
+2026-06-10 07:11:56,SITE-0034,3G,Cell Down,Critical,Huawei,Central
+2026-06-10 07:11:59,SITE-0034,3G,BBU Failure,Critical,Huawei,Central
+2026-06-10 07:14:16,SITE-0034,3G,O&M Link Failure,Major,Huawei,Central
+2026-06-10 07:22:25,SITE-0032,5G,O&M Link Failure,Major,Huawei,West
+2026-06-10 14:03:05,SITE-0037,4G,Power Failure,Major,Nokia,South
+2026-06-10 14:07:02,SITE-0037,4G,O&M Link Failure,Major,Nokia,South
+2026-06-10 14:07:10,SITE-0037,4G,Cell Down,Major,Nokia,South
+2026-06-10 14:08:49,SITE-0037,4G,O&M Link Failure,Major,Nokia,South
+2026-06-10 14:11:45,SITE-0037,4G,Battery Low,Minor,Nokia,South
+2026-06-11 01:41:47,SITE-0006,3G,O&M Link Failure,Major,Nokia,Central
+2026-06-11 03:00:14,SITE-0061,5G,BBU Failure,Critical,Huawei,East
+2026-06-11 03:00:25,SITE-0061,5G,GPS Sync Lost,Minor,Huawei,East
+2026-06-11 03:01:55,SITE-0061,5G,Cell Down,Critical,Huawei,East
+2026-06-11 03:14:53,SITE-0068,4G,TRX Blocked,Major,Nokia,Central
+2026-06-11 05:02:01,SITE-0066,2G,RRU Failure,Major,Nokia,North
+2026-06-11 05:02:51,SITE-0066,2G,Cell Down,Critical,Nokia,North
+2026-06-11 05:03:36,SITE-0066,2G,TRX Blocked,Minor,Nokia,North
+2026-06-11 06:26:43,SITE-0019,4G,GPS Sync Lost,Major,Nokia,South
+2026-06-11 06:30:43,SITE-0019,4G,O&M Link Failure,Minor,Nokia,South
+2026-06-11 06:31:00,SITE-0019,4G,BBU Failure,Major,Nokia,South
+2026-06-11 06:33:07,SITE-0019,4G,O&M Link Failure,Minor,Nokia,South
+2026-06-11 06:34:24,SITE-0019,4G,O&M Link Failure,Minor,Nokia,South
+2026-06-11 10:04:30,SITE-0012,2G,GPS Sync Lost,Minor,Nokia,West
+2026-06-11 10:06:11,SITE-0012,2G,O&M Link Failure,Minor,Nokia,West
+2026-06-11 10:06:36,SITE-0012,2G,BBU Failure,Critical,Nokia,West
+2026-06-11 10:07:26,SITE-0012,2G,O&M Link Failure,Minor,Nokia,West
+2026-06-11 10:09:05,SITE-0012,2G,O&M Link Failure,Minor,Nokia,West
+2026-06-11 10:51:15,SITE-0069,3G,GPS Sync Lost,Minor,Ericsson,West
+2026-06-11 13:38:34,SITE-0012,2G,O&M Link Failure,Major,Nokia,West
+2026-06-11 14:59:04,SITE-0010,5G,GPS Sync Lost,Major,Ericsson,East
+2026-06-11 14:59:50,SITE-0010,5G,O&M Link Failure,Minor,Ericsson,East
+2026-06-11 14:59:58,SITE-0010,5G,GPS Sync Lost,Minor,Ericsson,East
+2026-06-11 15:03:07,SITE-0010,5G,BBU Failure,Critical,Ericsson,East
+2026-06-11 18:06:03,SITE-0034,3G,VSWR High,Major,Huawei,Central
+2026-06-11 21:59:14,SITE-0021,5G,Cell Down,Major,Huawei,East
+2026-06-11 22:03:44,SITE-0021,5G,O&M Link Failure,Minor,Huawei,East
+2026-06-11 22:08:30,SITE-0021,5G,Transmission Link Down,Major,Huawei,East
+2026-06-11 23:12:54,SITE-0069,3G,BBU Failure,Critical,Ericsson,West
+2026-06-12 01:38:44,SITE-0059,5G,O&M Link Failure,Major,Nokia,Central
+2026-06-12 04:24:31,SITE-0049,3G,O&M Link Failure,Minor,Nokia,East
+2026-06-12 06:17:43,SITE-0069,3G,Power Failure,Critical,Ericsson,West
+2026-06-12 09:47:39,SITE-0011,3G,Transmission Link Down,Critical,Nokia,East
+2026-06-12 09:51:41,SITE-0011,3G,O&M Link Failure,Major,Nokia,East
+2026-06-12 09:52:37,SITE-0011,3G,Cell Down,Critical,Nokia,East
+2026-06-12 14:31:13,SITE-0050,3G,Power Failure,Major,Huawei,Central
+2026-06-12 20:50:24,SITE-0032,5G,Transmission Link Down,Critical,Huawei,West
+2026-06-13 03:43:19,SITE-0027,3G,Battery Low,Major,Huawei,East
+2026-06-13 03:44:53,SITE-0027,3G,Cell Down,Critical,Huawei,East
+2026-06-13 03:48:07,SITE-0027,3G,Battery Low,Major,Huawei,East
+2026-06-13 03:49:26,SITE-0027,3G,O&M Link Failure,Major,Huawei,East
+2026-06-13 03:50:51,SITE-0027,3G,Power Failure,Critical,Huawei,East
+2026-06-13 10:41:18,SITE-0045,2G,RRU Failure,Critical,Ericsson,West
+2026-06-13 12:32:03,SITE-0053,4G,Battery Low,Major,Ericsson,South
+2026-06-13 13:04:12,SITE-0045,2G,TRX Blocked,Major,Ericsson,West
+2026-06-13 16:39:31,SITE-0012,2G,Power Failure,Major,Nokia,West
+2026-06-13 16:41:31,SITE-0012,2G,Cell Down,Critical,Nokia,West
+2026-06-13 16:44:17,SITE-0012,2G,Cell Down,Major,Nokia,West
+2026-06-13 16:44:51,SITE-0012,2G,Cell Down,Major,Nokia,West
+2026-06-13 18:14:57,SITE-0006,3G,Cell Down,Critical,Nokia,Central
+2026-06-13 21:10:24,SITE-0071,5G,VSWR High,Minor,Nokia,West
+2026-06-13 23:15:52,SITE-0057,3G,O&M Link Failure,Major,Huawei,West
+2026-06-13 23:16:23,SITE-0057,3G,BBU Failure,Major,Huawei,West
+2026-06-13 23:19:32,SITE-0057,3G,Cell Down,Major,Huawei,West
+2026-06-13 23:20:49,SITE-0057,3G,Cell Down,Major,Huawei,West
+2026-06-13 23:22:08,SITE-0057,3G,O&M Link Failure,Minor,Huawei,West
+2026-06-13 23:44:41,SITE-0037,4G,VSWR High,Major,Nokia,South
+2026-06-14 01:34:26,SITE-0061,5G,Transmission Link Down,Critical,Huawei,East
+2026-06-14 02:42:53,SITE-0015,2G,Battery Low,Minor,Ericsson,North
+2026-06-14 02:50:29,SITE-0015,2G,Power Failure,Critical,Ericsson,North
+2026-06-14 02:50:34,SITE-0015,2G,Cell Down,Critical,Ericsson,North
+2026-06-14 05:15:02,SITE-0045,2G,TRX Blocked,Minor,Ericsson,West
+2026-06-14 06:47:18,SITE-0064,2G,GPS Sync Lost,Minor,Ericsson,North
+2026-06-14 06:48:17,SITE-0064,2G,GPS Sync Lost,Minor,Ericsson,North
+2026-06-14 06:49:24,SITE-0064,2G,BBU Failure,Critical,Ericsson,North
+2026-06-14 06:52:59,SITE-0064,2G,GPS Sync Lost,Minor,Ericsson,North
+2026-06-14 06:56:32,SITE-0064,2G,GPS Sync Lost,Major,Ericsson,North
+2026-06-14 13:55:36,SITE-0005,2G,Transmission Link Down,Critical,Nokia,North
+2026-06-14 14:02:14,SITE-0036,5G,RRU Failure,Major,Huawei,West
+2026-06-14 14:45:53,SITE-0076,2G,Cell Down,Major,Nokia,West
+2026-06-14 14:49:00,SITE-0076,2G,TRX Blocked,Major,Nokia,West
+2026-06-14 14:51:36,SITE-0076,2G,TRX Blocked,Minor,Nokia,West
+2026-06-14 14:52:06,SITE-0076,2G,RRU Failure,Critical,Nokia,West
+2026-06-14 14:54:18,SITE-0076,2G,VSWR High,Minor,Nokia,West
+2026-06-14 15:33:24,SITE-0053,4G,TRX Blocked,Major,Ericsson,South
+2026-06-14 17:24:54,SITE-0014,4G,GPS Sync Lost,Minor,Nokia,West
+2026-06-14 17:25:32,SITE-0014,4G,Cell Down,Major,Nokia,West
+2026-06-14 17:29:40,SITE-0014,4G,O&M Link Failure,Minor,Nokia,West
+2026-06-14 17:30:42,SITE-0014,4G,Transmission Link Down,Major,Nokia,West
+2026-06-14 17:31:06,SITE-0014,4G,GPS Sync Lost,Minor,Nokia,West
+2026-06-15 00:52:16,SITE-0069,3G,VSWR High,Minor,Ericsson,West
+2026-06-15 02:57:06,SITE-0051,2G,Battery Low,Major,Huawei,East
+2026-06-15 02:58:12,SITE-0051,2G,Cell Down,Critical,Huawei,East
+2026-06-15 02:59:46,SITE-0051,2G,Battery Low,Major,Huawei,East
+2026-06-15 03:02:12,SITE-0051,2G,Power Failure,Major,Huawei,East
+2026-06-15 03:03:09,SITE-0051,2G,Battery Low,Major,Huawei,East
+2026-06-15 11:55:10,SITE-0042,5G,O&M Link Failure,Minor,Huawei,East
+2026-06-15 12:08:44,SITE-0049,3G,RRU Failure,Major,Nokia,East
+2026-06-15 12:19:36,SITE-0030,2G,O&M Link Failure,Minor,Nokia,Central
+2026-06-15 18:45:15,SITE-0003,2G,GPS Sync Lost,Minor,Huawei,Central
+2026-06-15 18:49:05,SITE-0003,2G,BBU Failure,Major,Huawei,Central
+2026-06-15 18:53:25,SITE-0003,2G,O&M Link Failure,Major,Huawei,Central
+2026-06-15 21:38:03,SITE-0021,5G,O&M Link Failure,Minor,Huawei,East
+2026-06-15 21:39:25,SITE-0021,5G,Cell Down,Major,Huawei,East
+2026-06-15 21:41:13,SITE-0021,5G,Cell Down,Major,Huawei,East
+2026-06-15 21:42:31,SITE-0021,5G,BBU Failure,Critical,Huawei,East
+2026-06-15 21:45:38,SITE-0021,5G,GPS Sync Lost,Minor,Huawei,East
+2026-06-15 22:11:05,SITE-0055,2G,RRU Failure,Major,Nokia,West
+2026-06-16 00:02:19,SITE-0058,3G,Battery Low,Major,Ericsson,Central
+2026-06-16 03:41:19,SITE-0062,5G,Power Failure,Critical,Huawei,West
+2026-06-16 07:24:32,SITE-0079,5G,Battery Low,Minor,Nokia,West
+2026-06-16 08:50:30,SITE-0022,3G,O&M Link Failure,Major,Ericsson,East
+2026-06-16 08:50:41,SITE-0022,3G,Power Failure,Critical,Ericsson,East
+2026-06-16 08:52:19,SITE-0022,3G,O&M Link Failure,Minor,Ericsson,East
+2026-06-16 08:53:56,SITE-0022,3G,Battery Low,Minor,Ericsson,East
+2026-06-16 08:55:26,SITE-0022,3G,O&M Link Failure,Major,Ericsson,East
+2026-06-16 09:47:18,SITE-0070,3G,O&M Link Failure,Major,Huawei,South
+2026-06-16 09:47:20,SITE-0070,3G,O&M Link Failure,Minor,Huawei,South
+2026-06-16 09:47:50,SITE-0070,3G,Cell Down,Critical,Huawei,South
+2026-06-16 09:49:04,SITE-0070,3G,Power Failure,Major,Huawei,South
+2026-06-16 09:55:25,SITE-0070,3G,Cell Down,Major,Huawei,South
+2026-06-16 13:54:34,SITE-0059,5G,RRU Failure,Major,Nokia,Central
+2026-06-16 23:32:06,SITE-0036,5G,GPS Sync Lost,Minor,Huawei,West
+2026-06-16 23:36:11,SITE-0036,5G,Transmission Link Down,Major,Huawei,West
+2026-06-16 23:37:46,SITE-0036,5G,GPS Sync Lost,Minor,Huawei,West
+2026-06-16 23:38:38,SITE-0036,5G,Cell Down,Critical,Huawei,West
+2026-06-16 23:38:57,SITE-0036,5G,Cell Down,Critical,Huawei,West
+2026-06-17 14:18:22,SITE-0040,5G,RRU Failure,Major,Huawei,North
+2026-06-17 14:20:55,SITE-0040,5G,Cell Down,Critical,Huawei,North
+2026-06-17 14:26:47,SITE-0040,5G,Cell Down,Critical,Huawei,North
+2026-06-17 17:27:39,SITE-0016,4G,Battery Low,Major,Huawei,Central
+2026-06-17 19:38:56,SITE-0032,5G,O&M Link Failure,Major,Huawei,West
+2026-06-17 19:41:07,SITE-0032,5G,O&M Link Failure,Major,Huawei,West
+2026-06-17 19:45:00,SITE-0032,5G,Power Failure,Major,Huawei,West
+2026-06-17 19:45:09,SITE-0032,5G,Cell Down,Major,Huawei,West
+2026-06-17 20:54:20,SITE-0041,5G,Power Failure,Major,Ericsson,Central
+2026-06-17 21:18:05,SITE-0011,3G,BBU Failure,Critical,Nokia,East
+2026-06-17 23:38:03,SITE-0065,3G,BBU Failure,Major,Huawei,South
+2026-06-18 01:00:57,SITE-0018,2G,GPS Sync Lost,Minor,Nokia,South
+2026-06-18 02:18:05,SITE-0058,3G,GPS Sync Lost,Major,Ericsson,Central
+2026-06-18 03:35:20,SITE-0062,5G,RRU Failure,Critical,Huawei,West
+2026-06-18 03:58:43,SITE-0007,2G,Battery Low,Major,Huawei,South
+2026-06-18 06:43:57,SITE-0074,4G,RRU Failure,Major,Ericsson,West
+2026-06-18 13:42:46,SITE-0049,3G,Cell Down,Critical,Nokia,East
+2026-06-18 13:43:30,SITE-0049,3G,Cell Down,Major,Nokia,East
+2026-06-18 13:48:55,SITE-0049,3G,O&M Link Failure,Major,Nokia,East
+2026-06-18 13:49:06,SITE-0049,3G,GPS Sync Lost,Minor,Nokia,East
+2026-06-18 13:51:21,SITE-0049,3G,BBU Failure,Critical,Nokia,East
+2026-06-19 00:28:16,SITE-0040,5G,Transmission Link Down,Critical,Huawei,North
+2026-06-19 02:13:14,SITE-0044,4G,O&M Link Failure,Major,Huawei,East
+2026-06-19 02:15:06,SITE-0044,4G,Cell Down,Critical,Huawei,East
+2026-06-19 02:16:10,SITE-0044,4G,O&M Link Failure,Minor,Huawei,East
+2026-06-19 02:16:55,SITE-0044,4G,Power Failure,Critical,Huawei,East
+2026-06-19 02:18:04,SITE-0044,4G,Battery Low,Major,Huawei,East
+2026-06-19 07:22:28,SITE-0032,5G,Transmission Link Down,Critical,Huawei,West
+2026-06-19 18:24:10,SITE-0023,3G,O&M Link Failure,Major,Huawei,East
+2026-06-19 18:26:51,SITE-0023,3G,Power Failure,Critical,Huawei,East
+2026-06-19 18:26:55,SITE-0023,3G,O&M Link Failure,Major,Huawei,East
+2026-06-19 19:26:21,SITE-0007,2G,Cell Down,Major,Huawei,South
+2026-06-19 21:10:20,SITE-0004,2G,O&M Link Failure,Major,Huawei,West
+2026-06-19 21:11:23,SITE-0004,2G,Transmission Link Down,Critical,Huawei,West
+2026-06-19 21:15:50,SITE-0004,2G,O&M Link Failure,Major,Huawei,West
+2026-06-19 22:12:44,SITE-0078,3G,VSWR High,Minor,Nokia,Central
+2026-06-19 22:37:40,SITE-0072,5G,O&M Link Failure,Major,Nokia,North
+2026-06-19 22:38:36,SITE-0072,5G,O&M Link Failure,Major,Nokia,North
+2026-06-19 22:38:42,SITE-0072,5G,GPS Sync Lost,Major,Nokia,North
+2026-06-19 22:38:55,SITE-0072,5G,Transmission Link Down,Major,Nokia,North
+2026-06-19 22:43:47,SITE-0072,5G,GPS Sync Lost,Major,Nokia,North
+2026-06-19 22:56:35,SITE-0072,5G,GPS Sync Lost,Major,Nokia,North
+2026-06-20 07:41:20,SITE-0011,3G,GPS Sync Lost,Minor,Nokia,East
+2026-06-20 07:44:20,SITE-0011,3G,Transmission Link Down,Critical,Nokia,East
+2026-06-20 07:44:28,SITE-0011,3G,Cell Down,Major,Nokia,East
+2026-06-20 19:45:54,SITE-0020,2G,Cell Down,Critical,Ericsson,East
+2026-06-20 19:47:27,SITE-0020,2G,O&M Link Failure,Minor,Ericsson,East
+2026-06-20 19:48:49,SITE-0020,2G,BBU Failure,Major,Ericsson,East
+2026-06-21 01:07:15,SITE-0062,5G,Cell Down,Critical,Huawei,West
+2026-06-21 01:07:25,SITE-0062,5G,Power Failure,Major,Huawei,West
+2026-06-21 01:07:36,SITE-0062,5G,Battery Low,Major,Huawei,West
+2026-06-21 01:08:09,SITE-0062,5G,O&M Link Failure,Minor,Huawei,West
+2026-06-21 01:43:20,SITE-0025,3G,Transmission Link Down,Major,Nokia,West
+2026-06-21 03:11:41,SITE-0011,3G,VSWR High,Minor,Nokia,East
+2026-06-21 04:17:25,SITE-0028,2G,TRX Blocked,Minor,Nokia,North
+2026-06-21 04:18:42,SITE-0028,2G,TRX Blocked,Major,Nokia,North
+2026-06-21 04:20:07,SITE-0028,2G,Cell Down,Major,Nokia,North
+2026-06-21 04:25:57,SITE-0028,2G,RRU Failure,Major,Nokia,North
+2026-06-21 04:31:17,SITE-0063,2G,RRU Failure,Major,Nokia,South
+2026-06-21 04:35:38,SITE-0063,2G,Cell Down,Major,Nokia,South
+2026-06-21 04:36:32,SITE-0063,2G,Cell Down,Major,Nokia,South
+2026-06-21 04:51:09,SITE-0022,3G,O&M Link Failure,Minor,Ericsson,East
+2026-06-21 04:52:42,SITE-0022,3G,GPS Sync Lost,Minor,Ericsson,East
+2026-06-21 04:56:32,SITE-0022,3G,GPS Sync Lost,Major,Ericsson,East
+2026-06-21 04:57:17,SITE-0022,3G,Transmission Link Down,Critical,Ericsson,East
+2026-06-21 11:39:15,SITE-0061,5G,Cell Down,Major,Huawei,East
+2026-06-21 11:39:28,SITE-0061,5G,O&M Link Failure,Major,Huawei,East
+2026-06-21 11:40:20,SITE-0061,5G,O&M Link Failure,Major,Huawei,East
+2026-06-21 11:42:40,SITE-0061,5G,BBU Failure,Critical,Huawei,East
+2026-06-21 15:29:44,SITE-0050,3G,GPS Sync Lost,Minor,Huawei,Central
+2026-06-21 15:30:53,SITE-0050,3G,O&M Link Failure,Minor,Huawei,Central
+2026-06-21 15:31:56,SITE-0050,3G,BBU Failure,Major,Huawei,Central
+2026-06-21 15:38:26,SITE-0050,3G,O&M Link Failure,Minor,Huawei,Central
+2026-06-21 16:16:41,SITE-0043,2G,Battery Low,Minor,Huawei,North
+2026-06-21 18:42:28,SITE-0016,4G,O&M Link Failure,Major,Huawei,Central
+2026-06-21 18:43:20,SITE-0016,4G,BBU Failure,Major,Huawei,Central
+2026-06-21 18:43:52,SITE-0016,4G,O&M Link Failure,Minor,Huawei,Central
+2026-06-21 19:09:09,SITE-0061,5G,RRU Failure,Critical,Huawei,East
+2026-06-22 01:43:43,SITE-0003,2G,Battery Low,Minor,Huawei,Central
+2026-06-22 01:44:58,SITE-0039,2G,TRX Blocked,Major,Nokia,South
+2026-06-22 04:49:33,SITE-0058,3G,Cell Down,Critical,Ericsson,Central
+2026-06-22 04:50:27,SITE-0058,3G,Transmission Link Down,Critical,Ericsson,Central
+2026-06-22 04:52:10,SITE-0058,3G,GPS Sync Lost,Major,Ericsson,Central
+2026-06-22 04:53:33,SITE-0058,3G,O&M Link Failure,Minor,Ericsson,Central
+2026-06-22 04:53:59,SITE-0058,3G,O&M Link Failure,Major,Ericsson,Central
+2026-06-22 05:00:06,SITE-0066,2G,BBU Failure,Major,Nokia,North
+2026-06-22 06:31:41,SITE-0022,3G,VSWR High,Minor,Ericsson,East
+2026-06-22 06:32:55,SITE-0022,3G,TRX Blocked,Minor,Ericsson,East
+2026-06-22 06:39:36,SITE-0022,3G,RRU Failure,Critical,Ericsson,East
+2026-06-22 07:12:17,SITE-0018,2G,RRU Failure,Critical,Nokia,South
+2026-06-22 14:22:16,SITE-0004,2G,O&M Link Failure,Major,Huawei,West
+2026-06-22 14:42:52,SITE-0073,2G,Battery Low,Major,Huawei,West
+2026-06-22 14:58:35,SITE-0032,5G,Cell Down,Critical,Huawei,West
+2026-06-22 14:59:49,SITE-0032,5G,GPS Sync Lost,Minor,Huawei,West
+2026-06-22 15:01:09,SITE-0032,5G,Cell Down,Critical,Huawei,West
+2026-06-22 15:01:11,SITE-0032,5G,GPS Sync Lost,Minor,Huawei,West
+2026-06-22 15:04:31,SITE-0032,5G,BBU Failure,Major,Huawei,West
+2026-06-22 15:30:15,SITE-0042,5G,Battery Low,Minor,Huawei,East
+2026-06-22 15:31:32,SITE-0042,5G,Power Failure,Critical,Huawei,East
+2026-06-22 15:35:23,SITE-0042,5G,O&M Link Failure,Minor,Huawei,East
+2026-06-22 15:36:26,SITE-0042,5G,Cell Down,Major,Huawei,East
+2026-06-22 15:37:33,SITE-0042,5G,Battery Low,Major,Huawei,East
+2026-06-22 16:47:38,SITE-0075,5G,RRU Failure,Critical,Huawei,North
+2026-06-22 16:49:25,SITE-0075,5G,VSWR High,Major,Huawei,North
+2026-06-22 16:55:05,SITE-0075,5G,VSWR High,Minor,Huawei,North
+2026-06-22 16:55:15,SITE-0075,5G,Cell Down,Critical,Huawei,North
+2026-06-22 16:55:36,SITE-0075,5G,TRX Blocked,Minor,Huawei,North
+2026-06-22 17:30:41,SITE-0053,4G,BBU Failure,Critical,Ericsson,South
+2026-06-22 18:18:09,SITE-0029,4G,TRX Blocked,Minor,Ericsson,East
+2026-06-22 20:46:10,SITE-0007,2G,O&M Link Failure,Minor,Huawei,South
+2026-06-22 20:59:05,SITE-0007,2G,Transmission Link Down,Critical,Huawei,South
+2026-06-22 20:59:28,SITE-0007,2G,Cell Down,Critical,Huawei,South
+2026-06-22 21:01:05,SITE-0007,2G,GPS Sync Lost,Major,Huawei,South
+2026-06-22 21:02:56,SITE-0007,2G,GPS Sync Lost,Minor,Huawei,South
+2026-06-23 00:51:12,SITE-0034,3G,O&M Link Failure,Major,Huawei,Central
+2026-06-23 06:07:20,SITE-0037,4G,Power Failure,Major,Nokia,South
+2026-06-23 07:51:29,SITE-0033,3G,BBU Failure,Critical,Ericsson,South
+2026-06-23 11:43:30,SITE-0023,3G,GPS Sync Lost,Minor,Huawei,East
+2026-06-23 11:46:50,SITE-0023,3G,O&M Link Failure,Minor,Huawei,East
+2026-06-23 11:47:09,SITE-0023,3G,O&M Link Failure,Minor,Huawei,East
+2026-06-23 11:51:41,SITE-0023,3G,BBU Failure,Major,Huawei,East
+2026-06-23 13:21:03,SITE-0055,2G,RRU Failure,Major,Nokia,West
+2026-06-23 14:33:19,SITE-0078,3G,O&M Link Failure,Minor,Nokia,Central
+2026-06-23 14:33:37,SITE-0078,3G,Cell Down,Major,Nokia,Central
+2026-06-23 14:35:40,SITE-0078,3G,Cell Down,Critical,Nokia,Central
+2026-06-23 14:36:39,SITE-0078,3G,BBU Failure,Major,Nokia,Central
+2026-06-24 04:05:25,SITE-0026,5G,O&M Link Failure,Major,Ericsson,Central
+2026-06-24 10:07:33,SITE-0052,5G,BBU Failure,Major,Nokia,North
+2026-06-24 10:11:48,SITE-0052,5G,GPS Sync Lost,Major,Nokia,North
+2026-06-24 10:13:48,SITE-0052,5G,GPS Sync Lost,Minor,Nokia,North
+2026-06-24 14:32:13,SITE-0008,5G,TRX Blocked,Minor,Nokia,West
+2026-06-24 23:01:16,SITE-0031,4G,Power Failure,Major,Nokia,West
+2026-06-25 00:54:45,SITE-0068,4G,BBU Failure,Major,Nokia,Central
+2026-06-25 02:15:46,SITE-0002,3G,Transmission Link Down,Major,Nokia,South
+2026-06-25 04:02:14,SITE-0032,5G,Transmission Link Down,Critical,Huawei,West
+2026-06-25 05:43:27,SITE-0049,3G,Power Failure,Critical,Nokia,East
+2026-06-25 05:47:07,SITE-0049,3G,Cell Down,Major,Nokia,East
+2026-06-25 05:48:36,SITE-0049,3G,O&M Link Failure,Minor,Nokia,East
+2026-06-25 05:50:58,SITE-0049,3G,Cell Down,Critical,Nokia,East
+2026-06-25 05:52:25,SITE-0049,3G,Cell Down,Major,Nokia,East
+2026-06-25 10:12:36,SITE-0037,4G,O&M Link Failure,Major,Nokia,South
+2026-06-25 10:17:02,SITE-0037,4G,GPS Sync Lost,Minor,Nokia,South
+2026-06-25 10:17:48,SITE-0037,4G,BBU Failure,Major,Nokia,South
+2026-06-25 15:05:03,SITE-0045,2G,Cell Down,Critical,Ericsson,West
+2026-06-25 18:16:22,SITE-0068,4G,GPS Sync Lost,Major,Nokia,Central
+2026-06-25 18:18:02,SITE-0068,4G,Cell Down,Major,Nokia,Central
+2026-06-25 18:21:15,SITE-0068,4G,Cell Down,Critical,Nokia,Central
+2026-06-25 18:22:23,SITE-0068,4G,BBU Failure,Major,Nokia,Central
+2026-06-25 18:25:47,SITE-0068,4G,O&M Link Failure,Minor,Nokia,Central
+2026-06-26 03:41:30,SITE-0049,3G,GPS Sync Lost,Major,Nokia,East
+2026-06-26 04:18:06,SITE-0047,4G,Cell Down,Major,Huawei,South
+2026-06-26 04:21:50,SITE-0047,4G,O&M Link Failure,Minor,Huawei,South
+2026-06-26 04:21:59,SITE-0003,2G,Battery Low,Minor,Huawei,Central
+2026-06-26 04:24:23,SITE-0047,4G,Battery Low,Major,Huawei,South
+2026-06-26 04:25:43,SITE-0047,4G,Power Failure,Critical,Huawei,South
+2026-06-26 04:33:46,SITE-0061,5G,O&M Link Failure,Major,Huawei,East
+2026-06-26 04:35:13,SITE-0061,5G,Cell Down,Major,Huawei,East
+2026-06-26 04:36:16,SITE-0061,5G,Power Failure,Critical,Huawei,East
+2026-06-26 04:36:46,SITE-0061,5G,Cell Down,Major,Huawei,East
+2026-06-26 04:37:07,SITE-0061,5G,Cell Down,Critical,Huawei,East
+2026-06-26 05:35:39,SITE-0038,5G,Power Failure,Major,Nokia,North
+2026-06-26 05:37:18,SITE-0038,5G,Cell Down,Critical,Nokia,North
+2026-06-26 05:39:35,SITE-0038,5G,Cell Down,Critical,Nokia,North
+2026-06-26 08:06:11,SITE-0072,5G,Transmission Link Down,Major,Nokia,North
+2026-06-26 08:10:58,SITE-0072,5G,O&M Link Failure,Minor,Nokia,North
+2026-06-26 08:11:00,SITE-0072,5G,GPS Sync Lost,Major,Nokia,North
+2026-06-26 13:28:18,SITE-0066,2G,Cell Down,Major,Nokia,North
+2026-06-26 13:31:09,SITE-0066,2G,Power Failure,Critical,Nokia,North
+2026-06-26 13:37:26,SITE-0066,2G,Battery Low,Major,Nokia,North
+2026-06-26 18:34:09,SITE-0019,4G,GPS Sync Lost,Major,Nokia,South
+2026-06-26 18:37:24,SITE-0019,4G,Transmission Link Down,Major,Nokia,South
+2026-06-26 18:39:19,SITE-0019,4G,O&M Link Failure,Minor,Nokia,South
+2026-06-26 18:41:21,SITE-0019,4G,Cell Down,Critical,Nokia,South
+2026-06-26 18:43:38,SITE-0019,4G,Cell Down,Critical,Nokia,South
+2026-06-26 19:04:30,SITE-0030,2G,Power Failure,Major,Nokia,Central
+2026-06-26 21:47:32,SITE-0077,4G,Transmission Link Down,Major,Nokia,South
+2026-06-26 21:49:47,SITE-0077,4G,Cell Down,Major,Nokia,South
+2026-06-26 21:50:05,SITE-0077,4G,O&M Link Failure,Major,Nokia,South
+2026-06-26 21:52:16,SITE-0077,4G,O&M Link Failure,Major,Nokia,South
+2026-06-27 04:08:42,SITE-0066,2G,Cell Down,Critical,Nokia,North
+2026-06-27 04:11:15,SITE-0066,2G,BBU Failure,Major,Nokia,North
+2026-06-27 04:14:23,SITE-0066,2G,Cell Down,Critical,Nokia,North
+2026-06-27 09:25:20,SITE-0076,2G,O&M Link Failure,Minor,Nokia,West
+2026-06-27 09:28:36,SITE-0076,2G,O&M Link Failure,Minor,Nokia,West
+2026-06-27 09:28:54,SITE-0076,2G,O&M Link Failure,Minor,Nokia,West
+2026-06-27 09:30:52,SITE-0056,2G,GPS Sync Lost,Major,Huawei,South
+2026-06-27 09:30:55,SITE-0076,2G,Cell Down,Critical,Nokia,West
+2026-06-27 09:31:01,SITE-0056,2G,GPS Sync Lost,Major,Huawei,South
+2026-06-27 09:31:42,SITE-0056,2G,BBU Failure,Critical,Huawei,South
+2026-06-27 09:33:14,SITE-0056,2G,Cell Down,Critical,Huawei,South
+2026-06-27 09:33:24,SITE-0076,2G,Transmission Link Down,Major,Nokia,West
+2026-06-27 09:33:32,SITE-0056,2G,GPS Sync Lost,Minor,Huawei,South
+2026-06-27 12:57:57,SITE-0064,2G,Power Failure,Major,Ericsson,North
+2026-06-27 12:58:28,SITE-0064,2G,Cell Down,Major,Ericsson,North
+2026-06-27 13:01:43,SITE-0064,2G,Cell Down,Critical,Ericsson,North
+2026-06-27 14:02:48,SITE-0050,3G,Power Failure,Major,Huawei,Central
+2026-06-27 14:04:21,SITE-0050,3G,O&M Link Failure,Minor,Huawei,Central
+2026-06-27 14:04:31,SITE-0050,3G,Cell Down,Critical,Huawei,Central
+2026-06-27 14:04:34,SITE-0050,3G,O&M Link Failure,Major,Huawei,Central
+2026-06-27 14:05:14,SITE-0050,3G,Cell Down,Major,Huawei,Central
+2026-06-27 17:47:46,SITE-0010,5G,Power Failure,Critical,Ericsson,East
